@@ -31,6 +31,7 @@
     "@angular/forms": "^22.0.2",
     "@angular/platform-browser": "^22.0.2",
     "@angular/router": "^22.0.2",
+    "@ng-primitives/mcp": "^0.122.0",
     "ng-primitives": "^0.122.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
